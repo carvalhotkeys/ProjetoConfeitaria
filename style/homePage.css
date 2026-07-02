@@ -427,15 +427,30 @@ height:220px;
 
 }
 .logo-circle{
-    width:110px;
-    height:110px;
-    background:#fce8ef;
-    border-radius:50%;
+
     display:flex;
     align-items:center;
     justify-content:center;
-    font-size:28px;
-    color:#d85d84;
+
+    width:auto;
+    height:auto;
+
+    background:transparent;
+    border-radius:0;
+
+    padding:0;
+    margin:0;
+
+}
+
+.logo-circle img{
+
+    width:90px;
+    height:90px;
+
+    object-fit:contain;
+    display:block;
+
 }
 
 .icon-circle{
@@ -902,3 +917,72 @@ gap:20px;
 
 }
 
+/* ===========================
+   NAVBAR RESPONSIVA
+=========================== */
+
+@media (max-width:991px){
+
+    .navbar{
+
+        padding:12px 0;
+
+    }
+
+    .navbar-brand{
+
+        gap:12px !important;
+
+    }
+
+    .logo-circle img{
+
+        width:65px;
+        height:65px;
+
+    }
+
+    .navbar-brand h5{
+
+        font-size:1.8rem;
+        margin:0;
+
+    }
+
+    .navbar-brand small{
+
+        font-size:.85rem;
+
+    }
+
+    .icon-circle{
+
+        width:42px;
+        height:42px;
+
+    }
+
+}
+
+@media (max-width:576px){
+
+    .logo-circle img{
+
+        width:55px;
+        height:55px;
+
+    }
+
+    .navbar-brand h5{
+
+        font-size:1.2rem;
+
+    }
+
+    .navbar-brand small{
+
+        font-size:.75rem;
+
+    }
+
+}
