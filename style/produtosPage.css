@@ -248,35 +248,37 @@ TOAST
 
     position:fixed;
 
-    top:25px;
-
     right:25px;
+    bottom:25px;
 
-    background:#ffffff;
+    width:380px;
+    min-height:95px;
 
-    color:#444;
+    background:#fff;
 
-    border-left:6px solid #e86d95;
+    border-radius:18px;
 
-    border-radius:15px;
-
-    padding:18px 22px;
+    padding:16px 18px;
 
     display:flex;
-
     align-items:center;
+    gap:15px;
 
-    gap:12px;
-
-    box-shadow:0 15px 35px rgba(0,0,0,.15);
-
-    z-index:99999;
-
-    opacity:0;
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
 
     transform:translateX(120%);
+    opacity:0;
 
     transition:.35s;
+
+    z-index:9999;
+
+}
+
+.toast-sucesso.mostrar{
+
+    transform:translateX(0);
+    opacity:1;
 
 }
 
