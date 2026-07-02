@@ -150,9 +150,27 @@ function mostrarToast(texto){
 
     toast.innerHTML = `
 
-        <i class="bi bi-check-circle-fill"></i>
+        <div class="toast-icon">
 
-        <span>${texto}</span>
+            <i class="bi bi-check-circle-fill"></i>
+
+        </div>
+
+        <div class="toast-conteudo">
+
+            <h6>Produto adicionado!</h6>
+
+            <p>${texto}</p>
+
+        </div>
+
+        <a href="carrinho.html" class="toast-btn">
+
+            <i class="bi bi-bag-heart-fill"></i>
+
+            Ver Carrinho
+
+        </a>
 
     `;
 
@@ -162,7 +180,7 @@ function mostrarToast(texto){
 
         toast.classList.add("mostrar");
 
-    },50);
+    },100);
 
     setTimeout(()=>{
 
@@ -172,9 +190,9 @@ function mostrarToast(texto){
 
             toast.remove();
 
-        },300);
+        },400);
 
-    },2500);
+    },4000);
 
 }
 
@@ -216,7 +234,7 @@ function adicionarCarrinho(id){
     }
 
     // Mensagem
-    mostrarToast("Produto adicionado ao carrinho!");
+    mostrarToast(produto.nome + " foi adicionado ao carrinho.");
 
 }
 
