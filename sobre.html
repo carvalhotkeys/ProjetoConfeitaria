@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Sobre Nós | Andreia Pessoa Confeitaria</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style/sobrePage.css" />
+    <link rel="stylesheet" href="style/homePage.css" />
+  </head>
+
+  <body>
+    <!-- ================= HEADER ================= -->
+
+    <header>
+      <!-- Barra Superior -->
+      <div class="topbar py-2">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-8 d-none d-lg-flex justify-content-start gap-4">
+              <span>
+                <i class="bi bi-cake2-fill text-danger me-2"></i>
+                Bolos Artesanais
+              </span>
+
+              <span>
+                <i class="bi bi-flower1 text-warning me-2"></i>
+                Ingredientes Selecionados
+              </span>
+
+              <span>
+                <i class="bi bi-heart-fill text-danger me-2"></i>
+                Feito com Amor
+              </span>
+            </div>
+
+            <div class="col-lg-4 text-center text-lg-end">
+              <a href="#" class="me-3">
+                <i class="bi bi-headset me-1"></i>
+
+                Atendimento
+              </a>
+
+              <a href="#">
+                <i class="bi bi-person-circle me-1"></i>
+
+                Minha Conta
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navbar -->
+
+      <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+        <div class="container">
+          <!-- Logo -->
+
+          <a
+            class="navbar-brand d-flex align-items-center gap-3"
+            href="index.html"
+          >
+            <div class="logo-circle">
+              <img src="imgs/logoredonda.png" alt="" />
+            </div>
+
+            <div>
+              <h5 class="m-0">Andreia Pessoa</h5>
+
+              <small>Confeitaria Artesanal</small>
+            </div>
+          </a>
+
+          <button
+            class="navbar-toggler"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav mx-auto">
+              <li class="nav-item">
+                <a class="nav-link active" href="index.html">
+                  <i class="bi bi-house-door-fill me-1"></i>
+
+                  Home
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="sobre.html">
+                  <i class="bi bi-heart-fill me-1"></i>
+
+                  Sobre
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="produtos.html">
+                  <i class="bi bi-cake2 me-1"></i>
+
+                  Produtos
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="contato.html">
+                  <i class="bi bi-envelope-fill me-1"></i>
+
+                  Contato
+                </a>
+              </li>
+            </ul>
+
+            <!-- Ícone sacolinha -->
+            <div class="d-flex gap-3">
+              <a href="carrinho.html" class="icon-circle position-relative">
+                <i class="bi bi-bag-heart"></i>
+
+                <span
+                  id="badgeCarrinho"
+                  class="badge bg-danger rounded-pill position-absolute top-0 start-100 translate-middle"
+                  style="display: none"
+                >
+                  0
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="about-hero">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-6">
+            <span class="hero-badge">
+              <i class="bi bi-heart-fill"></i>
+
+              Conheça nossa história
+            </span>
+
+            <h1 class="hero-title mt-4">
+              Uma paixão pela confeitaria que virou
+
+              <span>propósito.</span>
+            </h1>
+
+            <p class="hero-text mt-4">
+              A Andreia Pessoa Confeitaria nasceu do amor pela gastronomia, da
+              dedicação em criar doces artesanais e da vontade de transformar
+              momentos especiais em lembranças inesquecíveis.
+            </p>
+
+            <a href="produtos.html" class="btn btn-primary mt-3">
+              <i class="bi bi-cake2-fill me-2"></i>
+
+              Conheça nossos produtos
+            </a>
+          </div>
+
+          <div class="col-lg-6 text-center">
+            <img
+              src="imgs/aqpm.png"
+              class="img-fluid rounded-5 shadow-lg"
+              alt="Andreia Pessoa"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NOSSA HISTÓRIA ================= -->
+
+    <section class="about-story">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-6">
+            <img
+              src="imgs/poteaqpm.png"
+              class="img-fluid rounded-5 shadow"
+              alt="Confeitaria"
+            />
+          </div>
+
+          <div class="col-lg-6">
+            <h2 class="mb-4">Tudo começou com uma paixão pela gastronomia.</h2>
+
+            <p>
+              Durante sua graduação em Gastronomia, Andreia descobriu que a
+              confeitaria era muito mais do que preparar doces. Era uma forma de
+              expressar criatividade, carinho e criar experiências inesquecíveis
+              para as pessoas.
+            </p>
+
+            <p>
+              Os primeiros bolos foram produzidos para familiares e amigos. O
+              retorno positivo despertou o desejo de empreender e transformar
+              aquele talento em um negócio dedicado à confeitaria artesanal.
+            </p>
+
+            <p>
+              Com estudo constante, dedicação e muito amor pelo que faz, a
+              confeitaria cresceu oferecendo bolos personalizados, brownies,
+              cookies, doces gourmet e diversas opções para aniversários,
+              casamentos, empresas e celebrações.
+            </p>
+
+            <div class="row mt-5">
+              <div class="col-4">
+                <h3 class="text-danger">2015</h3>
+
+                <small> Início da Jornada </small>
+              </div>
+
+              <div class="col-4">
+                <h3 class="text-danger">+5 mil</h3>
+
+                <small> Clientes Atendidos </small>
+              </div>
+
+              <div class="col-4">
+                <h3 class="text-danger">❤</h3>
+
+                <small> Muito Amor </small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================
+        MISSÃO • VISÃO • VALORES
+    ======================================== -->
+
+    <section class="mission py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="section-subtitle"> Nossa Essência </span>
+
+          <h2>O que nos inspira todos os dias</h2>
+
+          <p class="text-muted">
+            Mais do que produzir doces, queremos criar experiências
+            inesquecíveis através da confeitaria artesanal.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="mission-card h-100">
+              <div class="icon-box">
+                <i class="bi bi-heart-fill"></i>
+              </div>
+
+              <h3>Missão</h3>
+
+              <p>
+                Produzir doces artesanais de alta qualidade, preparados com
+                carinho e ingredientes selecionados, proporcionando momentos
+                especiais para nossos clientes.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="mission-card h-100">
+              <div class="icon-box">
+                <i class="bi bi-stars"></i>
+              </div>
+
+              <h3>Visão</h3>
+
+              <p>
+                Ser referência em confeitaria artesanal na região, reconhecida
+                pelo sabor, criatividade e excelência no atendimento.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="mission-card h-100">
+              <div class="icon-box">
+                <i class="bi bi-award-fill"></i>
+              </div>
+
+              <h3>Valores</h3>
+
+              <p>
+                Amor pelo que fazemos, honestidade, respeito ao cliente,
+                inovação e compromisso com a qualidade em cada detalhe.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================
+            LINHA DO TEMPO
+    ======================================== -->
+
+    <section class="timeline py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="section-subtitle"> Nossa Jornada </span>
+
+          <h2>Uma história construída com dedicação</h2>
+        </div>
+
+        <div class="timeline-wrapper">
+          <div class="timeline-item">
+            <div class="timeline-year">2015</div>
+
+            <div class="timeline-content">
+              <h4>O início de um sonho</h4>
+
+              <p>
+                Durante a graduação em Gastronomia, Andreia começou a produzir
+                bolos para familiares e amigos, descobrindo sua paixão pela
+                confeitaria.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2017</div>
+
+            <div class="timeline-content">
+              <h4>Primeiras encomendas</h4>
+
+              <p>
+                O crescimento da procura pelos produtos mostrou que era hora de
+                transformar o sonho em um negócio.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2020</div>
+
+            <div class="timeline-content">
+              <h4>Consolidação da marca</h4>
+
+              <p>
+                Ampliação do cardápio com brownies, cookies, bolos
+                personalizados e doces para diversas ocasiões.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">Hoje</div>
+
+            <div class="timeline-content">
+              <h4>Uma confeitaria reconhecida</h4>
+
+              <p>
+                Centenas de clientes atendidos e uma marca conhecida pelo
+                atendimento acolhedor e pela qualidade dos produtos.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================
+            REPORTAGEM
+    ======================================== -->
+
+    <section class="about-feature py-5">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-6">
+            <img
+              src="imgs/academassai.png"
+              class="img-fluid rounded-5 shadow"
+              alt="Academia Assaí"
+            />
+          </div>
+
+          <div class="col-lg-6">
+            <span class="section-subtitle"> Reconhecimento </span>
+
+            <h2>Uma trajetória que inspira.</h2>
+
+            <p>
+              A dedicação e o cuidado colocados em cada receita renderam
+              reconhecimento nacional por meio da Academia Assaí, que contou a
+              história da Andreia Pessoa como exemplo de empreendedorismo,
+              perseverança e paixão pela confeitaria.
+            </p>
+
+            <p>
+              A reportagem apresenta a evolução da confeitaria, os desafios
+              enfrentados e a importância de manter a qualidade artesanal em
+              todos os produtos.
+            </p>
+
+            <a
+              href="https://www.academiaassai.com.br/noticia/confeitaria-andreia-pessoa"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary mt-3"
+            >
+              <i class="bi bi-newspaper me-2"></i>
+
+              Ler a reportagem
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+            DIFERENCIAIS
+    =========================================== -->
+
+    <section class="about-differentials py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="section-subtitle">
+            Por que escolher a Andreia Pessoa?
+          </span>
+
+          <h2>Cada detalhe é preparado pensando em você.</h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6">
+            <div class="diff-card">
+              <i class="bi bi-cake2-fill"></i>
+
+              <h4>Receitas Artesanais</h4>
+
+              <p>Produção feita diariamente com muito carinho.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="diff-card">
+              <i class="bi bi-heart-fill"></i>
+
+              <h4>Feito com Amor</h4>
+
+              <p>Cada doce recebe atenção especial do início ao fim.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="diff-card">
+              <i class="bi bi-award-fill"></i>
+
+              <h4>Qualidade Premium</h4>
+
+              <p>Ingredientes selecionados para garantir sabor único.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="diff-card">
+              <i class="bi bi-truck"></i>
+
+              <h4>Entrega Segura</h4>
+
+              <p>Produtos preparados e entregues com todo cuidado.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+                    DEPOIMENTO
+    =========================================== -->
+
+    <section class="about-quote py-5">
+      <div class="container">
+        <div class="quote-box">
+          <i class="bi bi-quote"></i>
+
+          <p>
+            "A confeitaria me ensinou que cada bolo, cada doce e cada detalhe
+            podem fazer parte dos momentos mais felizes da vida de alguém. É por
+            isso que faço tudo com dedicação e carinho."
+          </p>
+
+          <h4>Andreia Pessoa</h4>
+
+          <span> Confeiteira e Fundadora </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+                    CTA
+    =========================================== -->
+
+    <section class="about-cta">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-8">
+            <h2>Vamos adoçar o seu próximo momento especial?</h2>
+
+            <p>
+              Faça sua encomenda e surpreenda quem você ama com produtos
+              artesanais preparados especialmente para sua ocasião.
+            </p>
+          </div>
+
+          <div class="col-lg-4 text-lg-end">
+            <a href="contato.html" class="btn btn-light btn-lg">
+              <i class="bi bi-whatsapp me-2"></i>
+
+              Fazer Encomenda
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+                    FOOTER
+    =========================================== -->
+
+    <footer>
+      <div class="container">
+        <div class="row gy-5">
+          <div class="col-lg-4">
+            <div class="d-flex align-items-center gap-3 mb-4">
+              <div class="logo-circle" >
+                <img src="imgs/logoredonda.png" alt="" />
+              </div>
+
+              <div>
+                <h4 class="mb-0">Andreia Pessoa</h4>
+
+                <small> Confeitaria Artesanal </small>
+              </div>
+            </div>
+
+            <p>
+              Transformando momentos especiais em doces lembranças, com receitas
+              artesanais feitas com muito carinho.
+            </p>
+
+            <div class="social-icons mt-4">
+              <a
+                href="https://www.instagram.com/andreiapessoaconfeitaria/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="bi bi-instagram"></i>
+              </a>
+
+              <a
+                href="https://www.facebook.com/andreiapessoaconfeitaria/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="bi bi-facebook"></i>
+              </a>
+
+              <a
+                href="https://web.whatsapp.com/send?phone=5518996840511"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="bi bi-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-2">
+            <h5>Empresa</h5>
+
+            <ul>
+              <li><a href="index.html">Home</a></li>
+
+              <li><a href="sobre.html">Sobre</a></li>
+
+              <li><a href="produtos.html">Produtos</a></li>
+
+              <li><a href="contato.html">Contato</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3">
+            <h5>Atendimento</h5>
+
+            <ul>
+              <li>
+                <i class="bi bi-telephone-fill me-2"></i>
+
+                (18) 99684-0511
+              </li>
+
+              <li>
+                <i class="bi bi-envelope-fill me-2"></i>
+
+                a4pm@confeitaria.com
+              </li>
+
+              <li>
+                <i class="bi bi-geo-alt-fill me-2"></i>
+
+                Presidente Prudente - SP
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3">
+            <h5>Funcionamento</h5>
+
+            <ul>
+              <li>Seg - Sex: 11h às 21h</li>
+
+              <li>Sábado: 11h às 21h</li>
+
+              <li>Domingo: 14h às 21h</li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="my-5" />
+
+        <div class="row align-items-center">
+          <div class="col-md-6">© 2026 Andrea Pessoa Confeitaria.</div>
+
+          <div class="col-md-6 text-md-end">
+            <i class="bi bi-credit-card"></i>
+
+            <i class="bi bi-paypal"></i>
+
+            <i class="bi bi-wallet2"></i>
+
+            <i class="bi bi-cash-stack"></i>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="javaScripts/badge.js"></script>
+  </body>
+</html>
