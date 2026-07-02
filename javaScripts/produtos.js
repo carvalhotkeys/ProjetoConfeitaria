@@ -58,7 +58,7 @@ const produtos = [
         id:8,
         nome:"Pote da Felicidade",
         preco:19.90,
-        imagem:"imgs/pote.jpg"
+        imagem:"imgs/potef.jpg"
     },
 
     {
